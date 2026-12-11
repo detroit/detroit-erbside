@@ -1,5 +1,11 @@
 # Detroit Erbside Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-erbside`](https://github.com/detroit/detroit/tree/master/plugins/detroit-erbside). Its release tags there are named `detroit-erbside-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-erbside) /
 [Report Issue](http://github.com/rubyworks/detroit-erbside/issues) /
 [Development](http://github.com/rubyworks/detroit-erbside)
